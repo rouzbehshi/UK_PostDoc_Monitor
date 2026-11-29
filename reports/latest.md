@@ -1,26 +1,14 @@
-# Run 2026-11-28
+# Run 2026-11-29
 
 - Universities scanned: 163
 - Pages loaded fine: 153 (72 with research posts, 81 with none listed today)
 - Problems: 10
 - jobs.ac.uk employer pages found: 0 of 163
-- Research postings listed today (both sources, de-duplicated): 442
-- **New since last run: 12**
+- Research postings listed today (both sources, de-duplicated): 441
+- **New since last run: 0**
 
 ## New postings
 
-- [Laboratory Manager and Experimental Researcher](https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/15273) — University of Edinburgh via university site (score 10)
-- [Research Associate in Data-Driven Alloy Design & Experimental Metallurgy for High-Temp Applications](https://jobs.le.ac.uk/vacancies/14253/research-associate-in-data-driven-alloy-design--experimental-metallurgy-for-high-temp-applications.html) — University of Leicester via university site (score 5)
-- [Research Fellow in Radio Frequency Systems and Signal Processing](https://jobs.cranfield.ac.uk/vacancy/research-fellow-in-radio-frequency-systems-and-signal-processing-624082.html) — Cranfield University via university site (score 2)
-- [Research Associate- Virtual Patient](https://jobs.le.ac.uk/vacancies/14216/research-associate-virtual-patient.html) — University of Leicester via university site (score 2)
-- [Research Associate/Research Fellow](https://www.imperial.ac.uk/jobs/search-jobs/description/index.php?jobId=30176&jobTitle=Research+Associate%2FResearch+Fellow) — Imperial College London via university site (score 1)
-- [Research Assistant](https://jobs.le.ac.uk/vacancies/14242/research-assistant.html) — University of Leicester via university site (score 0)
-- [Research Assistant](https://jobs.le.ac.uk/vacancies/14244/research-assistant.html) — University of Leicester via university site (score 0)
-- [Senior Research Fellow](https://jobs.royalholloway.ac.uk/vacancy.aspx?ref=1126-386) — Royal Holloway, University of London via university site (score 0)
-- [Senior Research Fellow](https://jobs.royalholloway.ac.uk/Vacancy.aspx?ref=1126-386) — Royal Holloway, University of London via university site (score 0)
-- [Research Fellow](https://workwithus.warwick.ac.uk/job/COVENTRY-Research-Fellow-CV4-7AL/1461501433/) — University of Warwick via university site (score 0)
-- [Research Fellow](https://workwithus.warwick.ac.uk/job/COVENTRY-Research-Fellow-CV4-7AL/1461508333/) — University of Warwick via university site (score 0)
-- [Research Associate, Riyadh University of Arts Partnership [Part-time, FTC]](https://jobs.rca.ac.uk/Vacancy.aspx?ref=150-26) — Royal College of Art via university site (score 0)
 
 ## Problems
 
@@ -54,7 +42,7 @@
 - Cardiff Metropolitan University (74 links; jobs.ac.uk: 0 research) <https://jobs.cardiffmet.ac.uk/vacancies.aspx?cat=-1>
 - University of Chester (129 links; jobs.ac.uk: 0 research) <https://jobs.chester.ac.uk/vacancies.aspx?cat=-1>
 - University of Chichester (27 links; jobs.ac.uk: 0 research) <https://unchili.webitrent.com/unchili_web/wrd/run/ETREC179GF.open?wvid=4211941WJu>
-- City St George's, University of London (163 links; jobs.ac.uk: 0 research) <https://jobs.citystgeorges.ac.uk/>
+- City St George's, University of London (138 links; jobs.ac.uk: 0 research) <https://jobs.citystgeorges.ac.uk/>
 - University for the Creative Arts (121 links; jobs.ac.uk: 0 research) <https://jobs.ucreative.ac.uk/vacancies.aspx?cat=-1>
 - University of Cumbria (149 links; jobs.ac.uk: 0 research) <https://jobs.cumbria.ac.uk/vacancies.aspx?cat=-1>
 - Edinburgh Napier University (37 links; jobs.ac.uk: 0 research) <https://jobs.napier.ac.uk/mthrprod_webrecruitment/wrd/run/ETREC107GF.open?WVID=4376296Olf>
@@ -100,7 +88,7 @@
 - St Mary's University, Twickenham (53 links; jobs.ac.uk: 0 research) <https://ce0230li.webitrent.com/ce0230li_webrecruitment/wrd/run/ETREC179GF.open?WVID=4008204rQb>
 - University of Staffordshire (112 links; jobs.ac.uk: 0 research) <https://jobs.staffs.ac.uk/vacancies.aspx?cat=-1>
 - University of Strathclyde (178 links; jobs.ac.uk: 0 research) <https://www.strath.ac.uk/workwithus/vacancies/>
-- University of Suffolk (122 links; jobs.ac.uk: 0 research) <https://www.uos.ac.uk/about/working-for-us/>
+- University of Suffolk (123 links; jobs.ac.uk: 0 research) <https://www.uos.ac.uk/about/working-for-us/>
 - Teesside University (45 links; jobs.ac.uk: 0 research) <https://tuwpapps.tees.ac.uk/trent22live_webrecruitment/wrd/run/ETREC179GF.open?WVID=99338178cL>
 - University of Wales Trinity Saint David (31 links; jobs.ac.uk: 0 research) <https://jobs.uwtsd.ac.uk/Home>
 - University of the West of Scotland (31 links; jobs.ac.uk: 0 research) <https://ce0974li.webitrent.com/ce0974li_webrecruitment/wrd/run/etrec179gf.open?wvid=3866692FHL>
@@ -113,8 +101,8 @@
 - Liverpool School of Tropical Medicine (125 links; jobs.ac.uk: 0 research) <https://www.lstmed.ac.uk/>
 - Courtauld Institute of Art (82 links; jobs.ac.uk: 0 research) <https://courtauld.ac.uk/>
 - Royal College of Music (107 links; jobs.ac.uk: 0 research) <https://www.rcm.ac.uk/>
-- Royal Academy of Music (60 links; jobs.ac.uk: 0 research) <https://www.ram.ac.uk/>
+- Royal Academy of Music (59 links; jobs.ac.uk: 0 research) <https://www.ram.ac.uk/>
 - Royal Northern College of Music (301 links; jobs.ac.uk: 0 research) <https://www.rncm.ac.uk/>
-- Royal Conservatoire of Scotland (227 links; jobs.ac.uk: 0 research) <https://www.rcs.ac.uk/>
-- Trinity Laban Conservatoire of Music and Dance (162 links; jobs.ac.uk: 0 research) <https://www.trinitylaban.ac.uk/>
+- Royal Conservatoire of Scotland (226 links; jobs.ac.uk: 0 research) <https://www.rcs.ac.uk/>
+- Trinity Laban Conservatoire of Music and Dance (161 links; jobs.ac.uk: 0 research) <https://www.trinitylaban.ac.uk/>
 - University College of Estate Management (99 links; jobs.ac.uk: 0 research) <https://www.ucem.ac.uk/>
