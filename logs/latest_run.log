@@ -1,178 +1,174 @@
+[ok       ]   1 research /   12 links  Abertay University
 [ok       ]   0 research /  104 links  Aberystwyth University
-[ok       ]   0 research /   86 links  Arden University
-[ok       ]   0 research /   25 links  Abertay University
+[ok       ]   0 research /   84 links  Arden University
 [ok       ]   0 research /   43 links  University of the Arts London
 [ok       ]   6 research /   50 links  Aston University
-[ok       ]   2 research /  134 links  University of Aberdeen
 [ok       ]   0 research /  107 links  Arts University Plymouth
-[ok       ]   1 research /   26 links  Bath Spa University
+[ok       ]   3 research /  135 links  University of Aberdeen
 [ok       ]   0 research /  413 links  Arts University Bournemouth
+[ok       ]   1 research /   26 links  Bath Spa University
+[ok       ]   7 research /   67 links  University of Bath
 [ok       ]   1 research /   61 links  Bangor University
-[ok       ]   0 research /  128 links  Anglia Ruskin University
-[ok       ]   7 research /   64 links  University of Bath
-[ok       ]   2 research /   20 links  Birkbeck, University of London
 [ok       ]   0 research /   25 links  University of Bedfordshire
+[ok       ]   0 research /  126 links  Anglia Ruskin University
+[ok       ]   2 research /   20 links  Birkbeck, University of London
 [blocked  ]   0 research /    0 links  Birmingham Newman University
+[ok       ]   4 research /   40 links  Bournemouth University
 [ok       ]   0 research /   49 links  University of Birmingham
-[ok       ]   4 research /   39 links  Bournemouth University
-[ok       ]   0 research /   58 links  BIMM University
-[ok       ]   0 research /  140 links  Birmingham City University
-[heartbeat] 60s elapsed, memory available 14623 MB
-[ok       ]   0 research /   76 links  University of Brighton
+[ok       ]   0 research /   55 links  BIMM University
+[ok       ]   0 research /  139 links  Birmingham City University
+[ok       ]   0 research /   77 links  University of Brighton
+[heartbeat] 60s elapsed, memory available 14572 MB
 [ok       ]   0 research /  110 links  University of Bradford
-[ok       ]  14 research /  131 links  University of Bristol
-[ok       ]   3 research /  148 links  Brunel University of London
+[ok       ]   0 research /   72 links  BPP University
+[ok       ]  16 research /  132 links  University of Bristol
+[ok       ]  57 research /  321 links  University of Cambridge
+[ok       ]   3 research /  149 links  Brunel University of London
 [ok       ]   1 research / 1254 links  Buckinghamshire New University
-[ok       ]  59 research /  338 links  University of Cambridge
-[ok       ]   0 research /   83 links  BPP University
+[ok       ]   0 research /  427 links  University of Buckingham
 [ok       ]   0 research /   51 links  Canterbury Christ Church University
-[ok       ]   0 research /   75 links  Cardiff Metropolitan University
-[ok       ]   0 research /  124 links  University of Chester
-[ok       ]   9 research /   78 links  Cardiff University
+[ok       ]   0 research /   76 links  Cardiff Metropolitan University
+[ok       ]   0 research /  123 links  University of Chester
 [ok       ]   0 research /   27 links  University of Chichester
+[ok       ]   9 research /   82 links  Cardiff University
 [ok       ]   3 research /   55 links  Coventry University
-[heartbeat] 120s elapsed, memory available 14293 MB
+[ok       ]   0 research /  158 links  University of Cumbria
 [ok       ]   0 research /  123 links  University for the Creative Arts
-[ok       ]   5 research /  120 links  Cranfield University
-[ok       ]   0 research /  170 links  City St George's, University of London
-[ok       ]   0 research /  148 links  University of Cumbria
+[ok       ]   5 research /  132 links  Cranfield University
 [blocked  ]   0 research /    0 links  University of Dundee
+[ok       ]   0 research /  162 links  City St George's, University of London
+[ok       ]  12 research /   52 links  Durham University
 [ok       ]   2 research /   47 links  University of East Anglia
-[ok       ]   2 research /   89 links  University of Derby
-[ok       ]  15 research /   58 links  Durham University
-[ok       ]   1 research /   30 links  University of East London
-[ok       ]   1 research /   42 links  Edge Hill University
+[heartbeat] 120s elapsed, memory available 14413 MB
 [ok       ]   1 research /  244 links  De Montfort University
-[ok       ]  19 research /   60 links  University of Edinburgh
-[ok       ]   0 research /   37 links  Edinburgh Napier University
+[ok       ]   1 research /   30 links  University of East London
+[ok       ]   1 research /   43 links  Edge Hill University
+[ok       ]   2 research /   96 links  University of Derby
+[ok       ]  18 research /   59 links  University of Edinburgh
 [blocked  ]   0 research /    0 links  Glasgow Caledonian University
+[ok       ]   0 research /   39 links  University of Essex
 [ok       ]   0 research /  105 links  Falmouth University
 [ok       ]   2 research /  243 links  University of Glasgow
-[ok       ]   0 research /   47 links  University of Essex
-[ok       ]  34 research /  124 links  University of Exeter
-[heartbeat] 180s elapsed, memory available 14639 MB
-[ok       ]   4 research /   19 links  University of Gloucestershire
-[ok       ]   2 research /   47 links  Harper Adams University
-[ok       ]   0 research /   84 links  University of Greater Manchester
+[ok       ]   2 research /   19 links  University of Gloucestershire
+[ok       ]  32 research /  120 links  University of Exeter
+[ok       ]   0 research /   36 links  Edinburgh Napier University
+[ok       ]   1 research /   46 links  Harper Adams University
+[ok       ]   0 research /   88 links  University of Greater Manchester
 [ok       ]   0 research /  128 links  Goldsmiths, University of London
 [ok       ]   0 research /  135 links  University of Greenwich
-[ok       ]   4 research /   17 links  Heriot-Watt University
+[ok       ]   4 research /   16 links  Heriot-Watt University
 [ok       ]   0 research /   54 links  Health Sciences University
-[ok       ]   0 research /   63 links  University of the Highlands and Islands
-[ok       ]   0 research /   19 links  University of Hertfordshire
 [ok       ]   0 research /   79 links  Hartpury University
+[ok       ]   0 research /   25 links  University of Hertfordshire
+[ok       ]   0 research /   63 links  University of the Highlands and Islands
+[heartbeat] 180s elapsed, memory available 14413 MB
+[ok       ]   1 research /   75 links  University of Kent
 [ok       ]   0 research /   48 links  University of Hull
 [ok       ]   0 research /  150 links  Keele University
 [ok       ]   0 research /   19 links  University of Huddersfield
-[ok       ]   1 research /   75 links  University of Kent
 [ok       ]   1 research /   55 links  Kingston University
-[ok       ]  23 research /  180 links  Imperial College London
-[heartbeat] 240s elapsed, memory available 14495 MB
-[ok       ]   6 research /   56 links  Lancaster University
-[ok       ]   1 research /   30 links  University of Law
-[ok       ]   0 research /  122 links  University of Lancashire
+[ok       ]   7 research /   57 links  Lancaster University
+[ok       ]   0 research /   30 links  University of Law
+[ok       ]  39 research /  204 links  Imperial College London
 [ok       ]   0 research /   35 links  Leeds Arts University
-[ok       ]  21 research /   87 links  University of Leeds
+[ok       ]   0 research /  124 links  University of Lancashire
+[ok       ]  24 research /   89 links  University of Leeds
 [ok       ]   0 research /   27 links  Leeds Trinity University
-[ok       ]  20 research /  163 links  King's College London
-[ok       ]   5 research /   58 links  University of Lincoln
+[ok       ]  22 research /  163 links  King's College London
 [ok       ]   8 research /   68 links  University of Leicester
 [ok       ]   0 research /   72 links  Lincoln Bishop University
-[ok       ]   1 research /  566 links  Leeds Beckett University
-[ok       ]   2 research /   24 links  Liverpool John Moores University
+[ok       ]   5 research /   59 links  University of Lincoln
+[ok       ]   2 research /   25 links  Liverpool John Moores University
 [ok       ]   0 research /    8 links  University of Liverpool
 [blocked  ]   0 research /    0 links  London South Bank University
+[heartbeat] 240s elapsed, memory available 14204 MB
 [ok       ]   0 research /   14 links  London School of Economics and Political Science
 [ok       ]   0 research /   15 links  University of London
-[heartbeat] 300s elapsed, memory available 14279 MB
 [ok       ]   0 research /  122 links  London Metropolitan University
+[ok       ]   1 research /  566 links  Leeds Beckett University
 [ok       ]   9 research /   36 links  University of Manchester
-[error    ]   0 research /  215 links  University of Buckingham
-[ok       ]   2 research /   48 links  Manchester Metropolitan University
-Future exception was never retrieved
-future: <Future finished exception=TargetClosedError('Target page, context or browser has been closed')>
-playwright._impl._errors.TargetClosedError: Target page, context or browser has been closed
-[ok       ]  18 research /  185 links  Loughborough University
+[ok       ]   2 research /   54 links  Manchester Metropolitan University
 [ok       ]  14 research /   55 links  Newcastle University
-[ok       ]   0 research /   51 links  University of Northampton
-[ok       ]   0 research /  194 links  Northeastern University London
+[ok       ]  18 research /  202 links  Loughborough University
 [ok       ]   0 research /  130 links  Middlesex University
+[ok       ]   0 research /   51 links  University of Northampton
 [ok       ]   3 research /  187 links  Northumbria University
+[ok       ]   0 research /  194 links  Northeastern University London
 [ok       ]   0 research /   19 links  Nottingham Trent University
-[ok       ]  16 research /  113 links  University of Nottingham
 [ok       ]   0 research /  116 links  Norwich University of the Arts
 [blocked  ]   0 research /    0 links  University of Oxford
+[ok       ]   0 research /  116 links  Open University
 [ok       ]   1 research /  100 links  Oxford Brookes University
-[ok       ]   1 research /   17 links  University of Plymouth
+[heartbeat] 300s elapsed, memory available 14193 MB
 [blocked  ]   0 research /    0 links  University of Portsmouth
+[ok       ]   1 research /   17 links  University of Plymouth
 [ok       ]   0 research / 3974 links  Liverpool Hope University
-[heartbeat] 360s elapsed, memory available 14390 MB
-[ok       ]   0 research /  115 links  Open University
-[ok       ]  24 research /  164 links  Queen Mary University of London
+[ok       ]  26 research /  167 links  Queen Mary University of London
 [ok       ]   0 research /   27 links  Plymouth Marjon University
+[ok       ]   1 research /  129 links  Queen's University Belfast
 [ok       ]   1 research /  242 links  University of Reading
 [blocked  ]   0 research /    0 links  Regent's University London
-[ok       ]   1 research /  129 links  Queen's University Belfast
 [ok       ]   0 research /   80 links  Ravensbourne University London
 [ok       ]   0 research /   21 links  Richmond American University London
 [ok       ]   0 research /  165 links  Queen Margaret University
 [ok       ]   0 research /  107 links  Royal Agricultural University
-[ok       ]   1 research /   43 links  Royal Holloway, University of London
 [ok       ]   0 research /   50 links  Robert Gordon University
-[ok       ]   0 research /   27 links  University of Roehampton
-[ok       ]   0 research /  153 links  Royal Veterinary College
-[ok       ]   2 research /   44 links  SOAS University of London
+[ok       ]   1 research /   14 links  University of Roehampton
+[ok       ]   1 research /   44 links  Royal Holloway, University of London
 [ok       ]   0 research /  131 links  Sheffield Hallam University
+[ok       ]   0 research /  154 links  Royal Veterinary College
+[ok       ]   9 research /  112 links  University of Sheffield
 [blocked  ]   0 research /    0 links  University of South Wales
-[ok       ]   8 research /  110 links  University of Sheffield
+[ok       ]   2 research /   44 links  SOAS University of London
+[heartbeat] 360s elapsed, memory available 14304 MB
 [ok       ]   0 research /   44 links  Solent University
-[ok       ]   0 research /  148 links  University of Southampton
 [ok       ]   0 research /   70 links  University of Salford
+[ok       ]   0 research /  148 links  University of Southampton
+[error    ]   0 research /   43 links  University of Nottingham
 [ok       ]   0 research /   39 links  University of St Andrews
-[heartbeat] 420s elapsed, memory available 14462 MB
-[ok       ]   0 research /   53 links  St Mary's University, Twickenham
-[ok       ]   0 research /  119 links  University of Staffordshire
-[ok       ]   2 research /  223 links  University of Stirling
-[ok       ]   0 research /  178 links  University of Strathclyde
-[ok       ]  10 research /   53 links  University of Surrey
+[ok       ]   1 research /  203 links  University of Stirling
+[ok       ]   0 research /  118 links  University of Staffordshire
+[ok       ]   0 research /   47 links  St Mary's University, Twickenham
+[ok       ]   9 research /   52 links  University of Surrey
 [ok       ]   0 research /   56 links  University of Sunderland
-[ok       ]   3 research /   36 links  University of Sussex
+[ok       ]   0 research /  178 links  University of Strathclyde
+[ok       ]   4 research /   38 links  University of Sussex
 [error    ]   0 research /    0 links  University College Birmingham
-[ok       ]   6 research /  198 links  Swansea University
 [ok       ]   0 research /  124 links  University of Suffolk
 [blocked  ]   0 research /    0 links  University College London
-[ok       ]   0 research /   29 links  Teesside University
+[ok       ]   6 research /  204 links  Swansea University
 [ok       ]   0 research /   21 links  University of Wales Trinity Saint David
-[ok       ]   4 research /   57 links  Ulster University
+[ok       ]   5 research /   58 links  Ulster University
+[ok       ]   0 research /   29 links  Teesside University
 [ok       ]   0 research /   31 links  University of the West of Scotland
-[ok       ]  19 research /   93 links  University of Warwick
+[ok       ]  14 research /   93 links  University of Warwick
 [ok       ]   0 research /  112 links  University of West London
-[ok       ]   0 research /   16 links  University of Worcester
-[ok       ]   0 research /  189 links  University of Winchester
-[ok       ]   1 research /   51 links  Wrexham University
+[ok       ]   1 research /  187 links  University of Winchester
 [ok       ]   0 research /   86 links  University of Westminster
-[heartbeat] 480s elapsed, memory available 14426 MB
+[ok       ]   0 research /   16 links  University of Worcester
+[ok       ]   1 research /   51 links  Wrexham University
+[heartbeat] 420s elapsed, memory available 14473 MB
 [ok       ]   1 research /   36 links  University of Wolverhampton
-[ok       ]   2 research /   43 links  London School of Hygiene & Tropical Medicine
-[ok       ]   0 research /  111 links  York St John University
-[ok       ]  12 research /  331 links  University of York
 [ok       ]   0 research /   18 links  Institute of Cancer Research
-[ok       ]   0 research /   19 links  London Business School
-[ok       ]   1 research /   40 links  Royal College of Art
-[ok       ]   0 research /   86 links  Courtauld Institute of Art
-[ok       ]   0 research /   60 links  Royal Academy of Music
-[ok       ]   0 research /  102 links  Royal College of Music
+[ok       ]   3 research /   43 links  London School of Hygiene & Tropical Medicine
+[ok       ]   0 research /  111 links  York St John University
+[ok       ]   0 research /   16 links  London Business School
+[ok       ]  12 research /  335 links  University of York
+[ok       ]   1 research /   45 links  Royal College of Art
+[ok       ]   0 research /   85 links  Courtauld Institute of Art
+[ok       ]   0 research /   59 links  Royal Academy of Music
+[ok       ]   0 research /  103 links  Royal College of Music
 [ok       ]   0 research /  125 links  Liverpool School of Tropical Medicine
 [ok       ]   2 research /  446 links  Guildhall School of Music & Drama
 [blocked  ]   0 research /    0 links  Royal Central School of Speech and Drama
-[ok       ]   0 research /  304 links  Royal Northern College of Music
 [ok       ]   0 research /  228 links  Royal Conservatoire of Scotland
-[blocked  ]   0 research /    0 links  SRUC (Scotland's Rural College)
+[ok       ]   0 research /  304 links  Royal Northern College of Music
 [ok       ]   1 research /   75 links  Glasgow School of Art
-[ok       ]   0 research /  100 links  University College of Estate Management
-[heartbeat] 540s elapsed, memory available 14473 MB
-[ok       ]  15 research /  403 links  University of the West of England
-[ok       ]   0 research /  159 links  Trinity Laban Conservatoire of Music and Dance
+[blocked  ]   0 research /    0 links  SRUC (Scotland's Rural College)
+[ok       ]   0 research /  101 links  University College of Estate Management
+[heartbeat] 480s elapsed, memory available 14435 MB
+[ok       ]  16 research /  403 links  University of the West of England
+[ok       ]   0 research /  156 links  Trinity Laban Conservatoire of Music and Dance
 [jobs.ac.uk]   1 research /   5 jobs  Abertay University (abertay-university)
 [jobs.ac.uk]   3 research /  12 jobs  University of Aberdeen (university-of-aberdeen)
 [jobs.ac.uk]   0 research /   1 jobs  Aberystwyth University (aberystwyth-university)
@@ -181,169 +177,169 @@ playwright._impl._errors.TargetClosedError: Target page, context or browser has 
 [jobs.ac.uk]   0 research /   6 jobs  University of the Arts London (university-of-the-arts-london)
 [jobs.ac.uk]   0 research /   1 jobs  Arts University Bournemouth (arts-university-bournemouth)
 [jobs.ac.uk]   0 research /   1 jobs  Arts University Plymouth (arts-university-plymouth)
+[jobs.ac.uk]   1 research /   7 jobs  Bangor University (bangor-university)
 [jobs.ac.uk]   3 research /  16 jobs  Aston University (aston-university)
 [jobs.ac.uk]   0 research /   2 jobs  Bath Spa University (bath-spa-university)
-[jobs.ac.uk]   1 research /   5 jobs  Bangor University (bangor-university)
-[jobs.ac.uk]   5 research /  18 jobs  University of Bath (university-of-bath)
-[jobs.ac.uk]   2 research /   4 jobs  Birkbeck, University of London (birkbeck-university-of-london)
+[jobs.ac.uk]   5 research /  19 jobs  University of Bath (university-of-bath)
 [jobs.ac.uk]   0 research /   3 jobs  University of Bedfordshire (university-of-bedfordshire)
-[jobs.ac.uk]   0 research /   0 jobs  BIMM University (employer not found)
-[jobs.ac.uk]   9 research /  25 jobs  University of Birmingham (university-of-birmingham)
+[jobs.ac.uk]   2 research /   4 jobs  Birkbeck, University of London (birkbeck-university-of-london)
+[jobs.ac.uk]  11 research /  25 jobs  University of Birmingham (university-of-birmingham)
 [jobs.ac.uk]   0 research /   2 jobs  Birmingham City University (birmingham-city-university)
+[jobs.ac.uk]   0 research /   4 jobs  Birmingham Newman University (birmingham-newman-university)
 [jobs.ac.uk]   0 research /   0 jobs  BPP University (employer not found)
+[jobs.ac.uk]   0 research /   0 jobs  BIMM University (employer not found)
 [jobs.ac.uk]   3 research /   5 jobs  Bournemouth University (bournemouth-university)
-[jobs.ac.uk]   0 research /   5 jobs  Birmingham Newman University (birmingham-newman-university)
-[jobs.ac.uk]   0 research /   5 jobs  University of Bradford (university-of-bradford)
+[jobs.ac.uk]   0 research /   6 jobs  University of Bradford (university-of-bradford)
 [jobs.ac.uk]   0 research /   0 jobs  Brunel University of London (employer not found)
-[jobs.ac.uk]  10 research /  25 jobs  University of Bristol (university-of-bristol)
+[jobs.ac.uk]  11 research /  25 jobs  University of Bristol (university-of-bristol)
 [jobs.ac.uk]   0 research /   0 jobs  University of Brighton (employer not found)
-[jobs.ac.uk]   0 research /   5 jobs  University of Buckingham (university-of-buckingham)
-[jobs.ac.uk]   0 research /   0 jobs  Buckinghamshire New University (employer not found)
-[jobs.ac.uk]   9 research /  25 jobs  University of Cambridge (university-of-cambridge)
+[jobs.ac.uk]   0 research /   7 jobs  University of Buckingham (university-of-buckingham)
+[jobs.ac.uk]   0 research /   1 jobs  Buckinghamshire New University (buckinghamshire-new-university)
+[jobs.ac.uk]  10 research /  25 jobs  University of Cambridge (university-of-cambridge)
 [jobs.ac.uk]   0 research /   1 jobs  Cardiff Metropolitan University (cardiff-metropolitan-university)
+[jobs.ac.uk]   7 research /  17 jobs  Cardiff University (cardiff-university)
 [jobs.ac.uk]   0 research /   0 jobs  Canterbury Christ Church University (employer not found)
-[jobs.ac.uk]   7 research /  15 jobs  Cardiff University (cardiff-university)
 [jobs.ac.uk]   0 research /   3 jobs  University of Chester (university-of-chester)
 [jobs.ac.uk]   0 research /   2 jobs  University of Chichester (university-of-chichester)
-[heartbeat] 600s elapsed, memory available 14843 MB
-[jobs.ac.uk]   5 research /  22 jobs  City St George's, University of London (city-st-georges-university-of-london)
+[jobs.ac.uk]   5 research /  25 jobs  City St George's, University of London (city-st-georges-university-of-london)
+[heartbeat] 540s elapsed, memory available 14832 MB
+[jobs.ac.uk]   3 research /   5 jobs  Coventry University (coventry-university-group)
 [jobs.ac.uk]   4 research /   4 jobs  Cranfield University (cranfield-university)
 [jobs.ac.uk]   0 research /   4 jobs  University for the Creative Arts (university-for-the-creative-arts)
-[jobs.ac.uk]   3 research /   5 jobs  Coventry University (coventry-university-group)
 [jobs.ac.uk]   0 research /   6 jobs  University of Cumbria (university-of-cumbria)
 [jobs.ac.uk]   0 research /   7 jobs  University of Derby (university-of-derby)
 [jobs.ac.uk]   0 research /   0 jobs  De Montfort University (employer not found)
 [jobs.ac.uk]   2 research /   6 jobs  University of Dundee (university-of-dundee)
-[jobs.ac.uk]  11 research /  25 jobs  Durham University (durham-university)
+[jobs.ac.uk]  14 research /  25 jobs  Durham University (durham-university)
 [jobs.ac.uk]   2 research /  25 jobs  University of East Anglia (university-of-east-anglia)
 [jobs.ac.uk]   1 research /   2 jobs  University of East London (university-of-east-london)
 [jobs.ac.uk]   0 research /   1 jobs  Edinburgh Napier University (edinburgh-napier-university)
-[jobs.ac.uk]  11 research /  25 jobs  University of Edinburgh (the-university-of-edinburgh)
 [jobs.ac.uk]   0 research /   0 jobs  Edge Hill University (employer not found)
+[jobs.ac.uk]   9 research /  25 jobs  University of Edinburgh (the-university-of-edinburgh)
 [jobs.ac.uk]   0 research /  11 jobs  University of Essex (university-of-essex)
-[jobs.ac.uk]  13 research /  25 jobs  University of Exeter (university-of-exeter)
 [jobs.ac.uk]   0 research /   1 jobs  Falmouth University (falmouth-university)
-[jobs.ac.uk]  12 research /  25 jobs  University of Glasgow (university-of-glasgow)
-[jobs.ac.uk]   1 research /   2 jobs  University of Gloucestershire (university-of-gloucestershire)
+[jobs.ac.uk]  13 research /  25 jobs  University of Exeter (university-of-exeter)
+[jobs.ac.uk]   0 research /   1 jobs  University of Gloucestershire (university-of-gloucestershire)
 [jobs.ac.uk]   0 research /   0 jobs  Glasgow Caledonian University (employer not found)
-[jobs.ac.uk]   0 research /   3 jobs  Goldsmiths, University of London (goldsmiths-university-of-london)
+[jobs.ac.uk]  12 research /  25 jobs  University of Glasgow (university-of-glasgow)
 [jobs.ac.uk]   0 research /   0 jobs  University of Greenwich (employer not found)
+[jobs.ac.uk]   0 research /   3 jobs  Goldsmiths, University of London (goldsmiths-university-of-london)
 [jobs.ac.uk]   0 research /   0 jobs  Hartpury University (employer not found)
+[jobs.ac.uk]   0 research /   6 jobs  Harper Adams University (harper-adams-university)
 [jobs.ac.uk]   0 research /   0 jobs  University of Greater Manchester (employer not found)
-[jobs.ac.uk]   1 research /   5 jobs  Harper Adams University (harper-adams-university)
 [jobs.ac.uk]   0 research /   1 jobs  Health Sciences University (health-sciences-university)
 [jobs.ac.uk]   2 research /   3 jobs  Heriot-Watt University (heriot-watt-university)
-[jobs.ac.uk]   2 research /   5 jobs  University of Hertfordshire (university-of-hertfordshire)
+[jobs.ac.uk]   1 research /   4 jobs  University of Hertfordshire (university-of-hertfordshire)
 [jobs.ac.uk]   0 research /   0 jobs  University of the Highlands and Islands (employer not found)
 [jobs.ac.uk]   1 research /   7 jobs  University of Hull (university-of-hull)
 [jobs.ac.uk]   0 research /   8 jobs  University of Huddersfield (university-of-huddersfield)
 [jobs.ac.uk]   0 research /   0 jobs  University of Kent (employer not found)
 [jobs.ac.uk]  16 research /  25 jobs  Imperial College London (imperial-college-london)
-[jobs.ac.uk]   5 research /   8 jobs  Keele University (keele-university)
-[jobs.ac.uk]   7 research /  25 jobs  King's College London (kings-college-london)
+[jobs.ac.uk]   5 research /   7 jobs  Keele University (keele-university)
+[jobs.ac.uk]  10 research /  25 jobs  King's College London (kings-college-london)
 [jobs.ac.uk]   0 research /   3 jobs  Kingston University (kingston-university)
 [jobs.ac.uk]   0 research /   5 jobs  University of Lancashire (university-of-lancashire)
-[jobs.ac.uk]   0 research /   2 jobs  Leeds Arts University (leeds-arts-university)
 [jobs.ac.uk]   3 research /  11 jobs  Lancaster University (lancaster-university)
 [jobs.ac.uk]   0 research /   3 jobs  University of Law (the-university-of-law)
+[jobs.ac.uk]   0 research /   2 jobs  Leeds Arts University (leeds-arts-university)
 [jobs.ac.uk]   0 research /   3 jobs  Leeds Beckett University (leeds-beckett-university)
+[jobs.ac.uk]   9 research /  25 jobs  University of Leeds (university-of-leeds)
 [jobs.ac.uk]   0 research /   1 jobs  Leeds Trinity University (leeds-trinity-university)
-[jobs.ac.uk]   8 research /  25 jobs  University of Leeds (university-of-leeds)
 [jobs.ac.uk]   8 research /  19 jobs  University of Leicester (university-of-leicester)
 [jobs.ac.uk]   0 research /   1 jobs  Lincoln Bishop University (lincoln-bishop-university)
 [jobs.ac.uk]   1 research /   2 jobs  University of Lincoln (university-of-lincoln)
 [jobs.ac.uk]   0 research /   2 jobs  Liverpool Hope University (liverpool-hope-university)
-[jobs.ac.uk]   1 research /   3 jobs  Liverpool John Moores University (liverpool-john-moores-university)
-[jobs.ac.uk]   8 research /  25 jobs  University of Liverpool (university-of-liverpool)
 [jobs.ac.uk]   0 research /   2 jobs  London Metropolitan University (london-metropolitan-university)
-[jobs.ac.uk]  10 research /  25 jobs  London School of Economics and Political Science (london-school-of-economics-and-political-science)
-[jobs.ac.uk]   0 research /   1 jobs  University of London (university-of-london)
+[jobs.ac.uk]   1 research /   3 jobs  Liverpool John Moores University (liverpool-john-moores-university)
+[jobs.ac.uk]   7 research /  25 jobs  University of Liverpool (university-of-liverpool)
+[jobs.ac.uk]   9 research /  25 jobs  London School of Economics and Political Science (london-school-of-economics-and-political-science)
 [jobs.ac.uk]   0 research /   5 jobs  London South Bank University (london-south-bank-university)
-[jobs.ac.uk]   3 research /  16 jobs  Loughborough University (loughborough-university)
-[jobs.ac.uk]   1 research /  18 jobs  Manchester Metropolitan University (manchester-metropolitan-university)
+[jobs.ac.uk]   0 research /   1 jobs  University of London (university-of-london)
+[jobs.ac.uk]   3 research /  17 jobs  Loughborough University (loughborough-university)
 [jobs.ac.uk]   8 research /  25 jobs  University of Manchester (the-university-of-manchester)
+[jobs.ac.uk]   1 research /  20 jobs  Manchester Metropolitan University (manchester-metropolitan-university)
 [jobs.ac.uk]   0 research /   4 jobs  Middlesex University (middlesex-university)
-[jobs.ac.uk]   9 research /  25 jobs  Newcastle University (newcastle-university)
+[jobs.ac.uk]   0 research /  25 jobs  Newcastle University (newcastle-university)
 [jobs.ac.uk]   1 research /   5 jobs  Northeastern University London (northeastern-university-london)
 [jobs.ac.uk]   0 research /   3 jobs  Northumbria University (northumbria-university)
 [jobs.ac.uk]   0 research /   0 jobs  University of Northampton (employer not found)
-[heartbeat] 660s elapsed, memory available 14787 MB
 [jobs.ac.uk]   0 research /   2 jobs  Norwich University of the Arts (norwich-university-of-the-arts)
 [jobs.ac.uk]   2 research /   3 jobs  Nottingham Trent University (nottingham-trent-university)
-[jobs.ac.uk]   3 research /  23 jobs  University of Nottingham (university-of-nottingham)
-[jobs.ac.uk]  12 research /  25 jobs  University of Oxford (university-of-oxford)
-[jobs.ac.uk]   0 research /   6 jobs  Oxford Brookes University (oxford-brookes-university)
 [jobs.ac.uk]   0 research /   5 jobs  Open University (the-open-university)
+[jobs.ac.uk]   3 research /  22 jobs  University of Nottingham (university-of-nottingham)
+[jobs.ac.uk]   0 research /   7 jobs  Oxford Brookes University (oxford-brookes-university)
+[heartbeat] 600s elapsed, memory available 14786 MB
+[jobs.ac.uk]  13 research /  25 jobs  University of Oxford (university-of-oxford)
 [jobs.ac.uk]   3 research /  12 jobs  University of Plymouth (university-of-plymouth)
+[jobs.ac.uk]   0 research /   0 jobs  Queen Margaret University (employer not found)
 [jobs.ac.uk]   1 research /   3 jobs  University of Portsmouth (university-of-portsmouth)
 [jobs.ac.uk]   0 research /   0 jobs  Plymouth Marjon University (employer not found)
-[jobs.ac.uk]   0 research /   0 jobs  Queen Margaret University (employer not found)
-[jobs.ac.uk]  15 research /  25 jobs  Queen Mary University of London (queen-mary-university-of-london)
 [jobs.ac.uk]   7 research /  10 jobs  Queen's University Belfast (queens-university-belfast)
+[jobs.ac.uk]  15 research /  25 jobs  Queen Mary University of London (queen-mary-university-of-london)
 [jobs.ac.uk]   0 research /   3 jobs  Ravensbourne University London (ravensbourne-university-london)
-[jobs.ac.uk]   3 research /  24 jobs  University of Reading (university-of-reading)
 [jobs.ac.uk]   0 research /   1 jobs  Regent's University London (regents-university-london)
-[jobs.ac.uk]   0 research /   0 jobs  Richmond American University London (employer not found)
+[jobs.ac.uk]   3 research /  22 jobs  University of Reading (university-of-reading)
 [jobs.ac.uk]   0 research /   8 jobs  University of Roehampton (university-of-roehampton)
+[jobs.ac.uk]   0 research /   0 jobs  Richmond American University London (employer not found)
 [jobs.ac.uk]   0 research /   0 jobs  Robert Gordon University (employer not found)
-[jobs.ac.uk]   0 research /   0 jobs  Royal Veterinary College (employer not found)
 [jobs.ac.uk]   0 research /   1 jobs  Royal Agricultural University (royal-agricultural-university)
 [jobs.ac.uk]   1 research /   6 jobs  Royal Holloway, University of London (royal-holloway-university-of-london)
-[jobs.ac.uk]   1 research /   7 jobs  University of Salford (university-of-salford)
+[jobs.ac.uk]   0 research /   0 jobs  Royal Veterinary College (employer not found)
 [jobs.ac.uk]   2 research /   5 jobs  Sheffield Hallam University (sheffield-hallam-university)
-[jobs.ac.uk]   6 research /  25 jobs  University of Sheffield (university-of-sheffield)
+[jobs.ac.uk]   1 research /   7 jobs  University of Salford (university-of-salford)
+[jobs.ac.uk]   5 research /  25 jobs  University of Sheffield (university-of-sheffield)
 [jobs.ac.uk]   0 research /   0 jobs  Solent University (employer not found)
 [jobs.ac.uk]   0 research /   1 jobs  SOAS University of London (soas-university-of-london)
 [jobs.ac.uk]   9 research /  25 jobs  University of Southampton (university-of-southampton)
-[jobs.ac.uk]   5 research /  10 jobs  University of St Andrews (university-of-st-andrews)
 [jobs.ac.uk]   0 research /   0 jobs  University of South Wales (employer not found)
+[jobs.ac.uk]   5 research /  10 jobs  University of St Andrews (university-of-st-andrews)
 [jobs.ac.uk]   0 research /   4 jobs  University of Stirling (university-of-stirling)
 [jobs.ac.uk]   0 research /   0 jobs  St Mary's University, Twickenham (employer not found)
-[jobs.ac.uk]   1 research /  10 jobs  University of Strathclyde (university-of-strathclyde)
 [jobs.ac.uk]   0 research /   0 jobs  University of Staffordshire (employer not found)
-[jobs.ac.uk]   5 research /  25 jobs  University of Surrey (university-of-surrey)
-[jobs.ac.uk]   0 research /   0 jobs  University of Sunderland (employer not found)
+[jobs.ac.uk]   1 research /   7 jobs  University of Strathclyde (university-of-strathclyde)
 [jobs.ac.uk]   0 research /   0 jobs  University of Suffolk (employer not found)
+[jobs.ac.uk]   4 research /  25 jobs  University of Surrey (university-of-surrey)
+[jobs.ac.uk]   0 research /   0 jobs  University of Sunderland (employer not found)
 [jobs.ac.uk]   2 research /   4 jobs  University of Sussex (university-of-sussex)
-[jobs.ac.uk]   3 research /   5 jobs  Swansea University (swansea-university)
+[jobs.ac.uk]   4 research /  10 jobs  Swansea University (swansea-university)
+[jobs.ac.uk]   0 research /   6 jobs  University College Birmingham (university-college-birmingham)
 [jobs.ac.uk]   2 research /   2 jobs  Ulster University (ulster-university)
 [jobs.ac.uk]   0 research /   0 jobs  Teesside University (employer not found)
-[jobs.ac.uk]   0 research /   6 jobs  University College Birmingham (university-college-birmingham)
 [jobs.ac.uk]   7 research /  25 jobs  University College London (ucl)
 [jobs.ac.uk]   0 research /   1 jobs  University of Wales Trinity Saint David (university-of-wales-trinity-saint-david)
 [jobs.ac.uk]   4 research /  25 jobs  University of Warwick (university-of-warwick)
 [jobs.ac.uk]   1 research /   2 jobs  University of the West of England (uwe-bristol)
+[jobs.ac.uk]   0 research /   1 jobs  University of the West of Scotland (university-of-the-west-of-scotland)
 [jobs.ac.uk]   0 research /   1 jobs  University of West London (university-of-west-london)
-[jobs.ac.uk]   0 research /   0 jobs  University of the West of Scotland (employer not found)
-[jobs.ac.uk]   0 research /   5 jobs  University of Westminster (university-of-westminster)
+[jobs.ac.uk]   0 research /   6 jobs  University of Westminster (university-of-westminster)
 [jobs.ac.uk]   0 research /   1 jobs  University of Winchester (university-of-winchester)
 [jobs.ac.uk]   0 research /   3 jobs  University of Wolverhampton (university-of-wolverhampton)
+[jobs.ac.uk]   0 research /   1 jobs  York St John University (york-st-john-university)
 [jobs.ac.uk]   0 research /   0 jobs  University of Worcester (employer not found)
-[heartbeat] 720s elapsed, memory available 14630 MB
 [jobs.ac.uk]   0 research /   0 jobs  Wrexham University (employer not found)
-[jobs.ac.uk]   0 research /   0 jobs  York St John University (employer not found)
-[jobs.ac.uk]   4 research /  11 jobs  University of York (university-of-york)
-[jobs.ac.uk]   0 research /   0 jobs  London School of Hygiene & Tropical Medicine (employer not found)
+[jobs.ac.uk]   5 research /  14 jobs  University of York (university-of-york)
 [jobs.ac.uk]   0 research /   1 jobs  Institute of Cancer Research (the-institute-of-cancer-research)
+[jobs.ac.uk]   0 research /   0 jobs  London School of Hygiene & Tropical Medicine (employer not found)
 [jobs.ac.uk]   0 research /   1 jobs  London Business School (london-business-school)
-[jobs.ac.uk]   1 research /   1 jobs  Royal College of Art (royal-college-of-art)
 [jobs.ac.uk]   0 research /   0 jobs  Courtauld Institute of Art (employer not found)
-[jobs.ac.uk]   0 research /   0 jobs  Liverpool School of Tropical Medicine (employer not found)
-[jobs.ac.uk]   0 research /   1 jobs  Royal College of Music (royal-college-of-music)
+[jobs.ac.uk]   1 research /   1 jobs  Royal College of Art (royal-college-of-art)
+[jobs.ac.uk]   0 research /   1 jobs  Liverpool School of Tropical Medicine (liverpool-school-of-tropical-medicine)
+[jobs.ac.uk]   0 research /   2 jobs  Royal College of Music (royal-college-of-music)
 [jobs.ac.uk]   0 research /   0 jobs  Royal Academy of Music (employer not found)
 [jobs.ac.uk]   0 research /   0 jobs  Royal Northern College of Music (employer not found)
 [jobs.ac.uk]   0 research /   0 jobs  Royal Conservatoire of Scotland (employer not found)
-[jobs.ac.uk]   0 research /   0 jobs  Guildhall School of Music & Drama (employer not found)
-[jobs.ac.uk]   0 research /   3 jobs  Glasgow School of Art (glasgow-school-of-art)
+[heartbeat] 660s elapsed, memory available 14681 MB
 [jobs.ac.uk]   0 research /   1 jobs  Royal Central School of Speech and Drama (the-royal-central-school-of-speech-and-drama)
 [jobs.ac.uk]   0 research /   0 jobs  Trinity Laban Conservatoire of Music and Dance (employer not found)
+[jobs.ac.uk]   0 research /   0 jobs  Guildhall School of Music & Drama (employer not found)
 [jobs.ac.uk]   0 research /   0 jobs  SRUC (Scotland's Rural College) (employer not found)
+[jobs.ac.uk]   0 research /   3 jobs  Glasgow School of Art (glasgow-school-of-art)
 [jobs.ac.uk]   0 research /   0 jobs  University College of Estate Management (employer not found)
-# Run 2026-12-08
+# Run 2026-12-09
 
 - Universities scanned: 163
-- Pages loaded fine: 150 (65 with research posts, 85 with none listed today)
+- Pages loaded fine: 150 (66 with research posts, 84 with none listed today)
 - Problems: 13
-- jobs.ac.uk employer pages found: 122 of 163
-- Research postings listed today (both sources, de-duplicated): 585
-- **New since last run: 48**
+- jobs.ac.uk employer pages found: 126 of 163
+- Research postings listed today (both sources, de-duplicated): 591
+- **New since last run: 55**
