@@ -1,10 +1,10 @@
-# Run 2026-12-12
+# Run 2026-12-13
 
 - Universities scanned: 163
 - Pages loaded fine: 148 (65 with research posts, 83 with none listed today)
 - Problems: 15
-- jobs.ac.uk employer pages found: 127 of 163
-- Research postings listed today (both sources, de-duplicated): 586
+- jobs.ac.uk employer pages found: 126 of 163
+- Research postings listed today (both sources, de-duplicated): 585
 - **New since last run: 0**
 
 ## New postings
@@ -15,14 +15,14 @@
 - Birmingham Newman University: blocked  <https://newman.ac.uk/jobs/work-at-birmingham-newman/>
 - Brunel University of London: error TimeoutError: Page.goto: Timeout 45000ms exceeded. <https://careers.brunel.ac.uk/>
 - University of Dundee: blocked  <https://www.dundee.ac.uk/work-for-us/jobs>
-- Edinburgh Napier University: few_links  <https://jobs.napier.ac.uk/mthrprod_webrecruitment/wrd/run/ETREC107GF.open?WVID=4376296Olf>
+- Edinburgh Napier University: error Error: Page.goto: net::ERR_CERT_DATE_INVALID at https://jobs.napier.ac.uk/mthrprod_webrecruitment/wrd/run/ETREC107GF.open?WVID=4376296Olf <https://jobs.napier.ac.uk/mthrprod_webrecruitment/wrd/run/ETREC107GF.open?WVID=4376296Olf>
 - Glasgow Caledonian University: blocked  <https://www.gcu.ac.uk/jobs>
 - London South Bank University: blocked  <https://www.lsbu.ac.uk/>
 - University of Oxford: blocked  <https://www.ox.ac.uk/about/jobs>
 - University of Portsmouth: blocked  <https://www.port.ac.uk/about-us/working-at-portsmouth>
-- Regent's University London: blocked  <https://galileo.wd3.myworkdayjobs.com/regents_university_london_careersite>
+- Regent's University London: few_links  <https://galileo.wd3.myworkdayjobs.com/regents_university_london_careersite>
 - University of South Wales: blocked  <https://www.southwales.ac.uk/jobs/>
-- University College Birmingham: error Error: Page.goto: net::ERR_CONNECTION_REFUSED at https://jobs.ucb.ac.uk/ <https://jobs.ucb.ac.uk/>
+- University College Birmingham: error TimeoutError: Page.goto: Timeout 45000ms exceeded. <https://jobs.ucb.ac.uk/>
 - University College London: blocked  <https://www.ucl.ac.uk/work-at-ucl/search-jobs>
 - London School of Hygiene & Tropical Medicine: blocked  <https://jobs.lshtm.ac.uk/>
 - Royal Central School of Speech and Drama: blocked  <https://www.cssd.ac.uk/>
@@ -31,16 +31,16 @@
 ## Loaded but no research posts found on the university site (check if this persists)
 
 - Aberystwyth University (104 links; jobs.ac.uk: 0 research) <https://jobs.aber.ac.uk/en/home.html>
-- Anglia Ruskin University (124 links; jobs.ac.uk: 0 research) <https://jobs.aru.ac.uk/>
+- Anglia Ruskin University (120 links; jobs.ac.uk: 0 research) <https://jobs.aru.ac.uk/>
 - Arden University (79 links; jobs.ac.uk: 0 research) <https://careers.arden.ac.uk/jobs>
 - University of the Arts London (43 links; jobs.ac.uk: 0 research) <https://jobs.arts.ac.uk/>
 - Arts University Bournemouth (412 links; jobs.ac.uk: 0 research) <https://aub.ac.uk/working-at-aub/vacancies>
 - Arts University Plymouth (107 links; jobs.ac.uk: 0 research) <https://www.aup.ac.uk/>
 - University of Bedfordshire (25 links; jobs.ac.uk: 0 research) <https://ubedsli.webitrent.com/ubedsli_webrecruitment/wrd/run/ETREC179GF.open?WVID=084787GnQS>
 - BIMM University (55 links; jobs.ac.uk: 0 research) <https://www.bimm.university/careers/>
-- University of Birmingham (49 links; jobs.ac.uk: 11 research) <https://www.birmingham.ac.uk/jobs>
+- University of Birmingham (49 links; jobs.ac.uk: 10 research) <https://www.birmingham.ac.uk/jobs>
 - Birmingham City University (139 links; jobs.ac.uk: 0 research) <https://jobs.bcu.ac.uk/vacancies.aspx?cat=-1>
-- BPP University (72 links; jobs.ac.uk: 0 research) <https://vacancies.bpp.com/>
+- BPP University (68 links; jobs.ac.uk: 0 research) <https://vacancies.bpp.com/>
 - University of Bradford (113 links; jobs.ac.uk: 0 research) <https://jobs.bradford.ac.uk/vacancies.aspx?cat=-1>
 - University of Brighton (77 links; jobs.ac.uk: 0 research) <https://jobs.brighton.ac.uk/vacancies.aspx?cat=-1>
 - University of Buckingham (427 links; jobs.ac.uk: 0 research) <https://buckingham.ac.uk/about/hr>
@@ -48,11 +48,11 @@
 - Cardiff Metropolitan University (77 links; jobs.ac.uk: 0 research) <https://jobs.cardiffmet.ac.uk/vacancies.aspx?cat=-1>
 - University of Chester (123 links; jobs.ac.uk: 0 research) <https://jobs.chester.ac.uk/vacancies.aspx?cat=-1>
 - University of Chichester (27 links; jobs.ac.uk: 0 research) <https://unchili.webitrent.com/unchili_web/wrd/run/ETREC179GF.open?wvid=4211941WJu>
-- City St George's, University of London (139 links; jobs.ac.uk: 3 research) <https://jobs.citystgeorges.ac.uk/>
-- University for the Creative Arts (125 links; jobs.ac.uk: 0 research) <https://jobs.ucreative.ac.uk/vacancies.aspx?cat=-1>
+- City St George's, University of London (164 links; jobs.ac.uk: 3 research) <https://jobs.citystgeorges.ac.uk/>
+- University for the Creative Arts (124 links; jobs.ac.uk: 0 research) <https://jobs.ucreative.ac.uk/vacancies.aspx?cat=-1>
 - University of Cumbria (154 links; jobs.ac.uk: 0 research) <https://jobs.cumbria.ac.uk/vacancies.aspx?cat=-1>
 - Edge Hill University (111 links; jobs.ac.uk: 0 research) <https://jobs.edgehill.ac.uk/vacancies.aspx?cat=-1>
-- University of Essex (45 links; jobs.ac.uk: 0 research) <https://vacancies.essex.ac.uk/tlive_webrecruitment/wrd/run/ETREC179GF.open?WVID=9918109NEm>
+- University of Essex (16 links; jobs.ac.uk: 0 research) <https://vacancies.essex.ac.uk/tlive_webrecruitment/wrd/run/ETREC179GF.open?WVID=9918109NEm>
 - Falmouth University (105 links; jobs.ac.uk: 0 research) <https://jobs.falmouth.ac.uk/vacancies/vacancy-search-results.aspx?view=list>
 - Goldsmiths, University of London (129 links; jobs.ac.uk: 0 research) <https://jobs.gold.ac.uk/vacancies.aspx?cat=-1>
 - University of Greater Manchester (88 links; jobs.ac.uk: 0 research) <https://jobs.greatermanchester.ac.uk/vacancies.aspx?cat=-1>
@@ -60,7 +60,7 @@
 - Hartpury University (79 links; jobs.ac.uk: 0 research) <https://www.eteach.com/careers/hartpury-ac/>
 - Health Sciences University (54 links; jobs.ac.uk: 0 research) <https://ce0267li.webitrent.com/ce0267li_web/wrd/run/ETREC179GF.open?WVID=68832541iV>
 - University of Hertfordshire (25 links; jobs.ac.uk: 1 research) <https://www.jobs.herts.ac.uk/>
-- University of the Highlands and Islands (63 links; jobs.ac.uk: 0 research) <https://www.uhi.ac.uk/en/staff/vacancies>
+- University of the Highlands and Islands (62 links; jobs.ac.uk: 0 research) <https://www.uhi.ac.uk/en/staff/vacancies>
 - University of Hull (48 links; jobs.ac.uk: 2 research) <https://www.hull.ac.uk/about/jobs/>
 - Keele University (150 links; jobs.ac.uk: 3 research) <https://www.keele.ac.uk/vacancies>
 - University of Lancashire (124 links; jobs.ac.uk: 0 research) <https://jobs.lancashire.ac.uk/vacancies.aspx?cat=-1>
@@ -89,18 +89,18 @@
 - University of Salford (71 links; jobs.ac.uk: 2 research) <https://jobs.salford.ac.uk/>
 - Sheffield Hallam University (131 links; jobs.ac.uk: 2 research) <https://www.shu.ac.uk/jobs>
 - Solent University (44 links; jobs.ac.uk: 0 research) <https://recruitment.solent.ac.uk/home.html>
-- University of Southampton (143 links; jobs.ac.uk: 9 research) <https://jobs.soton.ac.uk/vacancies.aspx?cat=-1>
+- University of Southampton (142 links; jobs.ac.uk: 9 research) <https://jobs.soton.ac.uk/vacancies.aspx?cat=-1>
 - University of St Andrews (39 links; jobs.ac.uk: 4 research) <https://www.st-andrews.ac.uk/jobs>
 - St Mary's University, Twickenham (47 links; jobs.ac.uk: 0 research) <https://ce0230li.webitrent.com/ce0230li_webrecruitment/wrd/run/ETREC179GF.open?WVID=4008204rQb>
 - University of Staffordshire (116 links; jobs.ac.uk: 0 research) <https://jobs.staffs.ac.uk/vacancies.aspx?cat=-1>
-- University of Strathclyde (178 links; jobs.ac.uk: 1 research) <https://www.strath.ac.uk/workwithus/vacancies/>
+- University of Strathclyde (179 links; jobs.ac.uk: 1 research) <https://www.strath.ac.uk/workwithus/vacancies/>
 - University of Suffolk (124 links; jobs.ac.uk: 0 research) <https://www.uos.ac.uk/about/working-for-us/>
 - University of Sunderland (56 links; jobs.ac.uk: 0 research) <https://jobs.sunderland.ac.uk/vacancies.aspx?cat=-1>
 - Teesside University (29 links; jobs.ac.uk: 0 research) <https://tuwpapps.tees.ac.uk/trent22live_webrecruitment/wrd/run/ETREC179GF.open?WVID=99338178cL>
 - University of Wales Trinity Saint David (21 links; jobs.ac.uk: 0 research) <https://jobs.uwtsd.ac.uk/Home>
 - University of the West of Scotland (29 links; jobs.ac.uk: 0 research) <https://ce0974li.webitrent.com/ce0974li_webrecruitment/wrd/run/etrec179gf.open?wvid=3866692FHL>
 - University of West London (112 links; jobs.ac.uk: 0 research) <https://jobs.uwl.ac.uk/vacancies.aspx?cat=-1>
-- University of Westminster (86 links; jobs.ac.uk: 0 research) <https://vacancies.westminster.ac.uk/>
+- University of Westminster (81 links; jobs.ac.uk: 0 research) <https://vacancies.westminster.ac.uk/>
 - University of Worcester (16 links; jobs.ac.uk: 0 research) <https://jobs.worcester.ac.uk/>
 - York St John University (115 links; jobs.ac.uk: 0 research) <https://jobs.yorksj.ac.uk/vacancies.aspx?cat=-1>
 - Institute of Cancer Research (18 links; jobs.ac.uk: 0 research) <https://jobs.icr.ac.uk/vacancies/vacancy-search-results.aspx>
