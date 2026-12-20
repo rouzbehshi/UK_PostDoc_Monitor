@@ -1,51 +1,15 @@
-# Run 2026-12-19
+# Run 2026-12-20
 
 - Universities scanned: 163
-- Pages loaded fine: 149 (63 with research posts, 86 with none listed today)
-- Problems: 14
+- Pages loaded fine: 148 (63 with research posts, 85 with none listed today)
+- Problems: 15
 - jobs.ac.uk employer pages found: 121 of 163
-- Research postings listed today (both sources, de-duplicated): 607
-- **New since last run: 37**
+- Research postings listed today (both sources, de-duplicated): 606
+- **New since last run: 1**
 
 ## New postings
 
-- [Postdoctoral Research Associate in Reliable AI for Engineering](https://www.jobs.ac.uk/job/DUA213/postdoctoral-research-associate-in-reliable-ai-for-engineering) — Northeastern University London via jobs.ac.uk (score 17)
-- [LSE Fellow in Environmental Economics](https://www.jobs.ac.uk/job/DUA246/lse-fellow-in-environmental-economics) — London School of Economics and Political Science via jobs.ac.uk (score 12)
-- [Research Fellow in Applied Economics and Policy Evaluation](https://workwithus.warwick.ac.uk/job/COVENTRY-Research-Fellow-in-Applied-Economics-and-Policy-Evaluation-CV4-7AL/1467850933/) — University of Warwick via university site (score 12)
-- [Research Assistant - SAFER AI](https://www.jobs.ac.uk/job/DUA367/research-assistant-safer-ai) — Edinburgh Napier University via jobs.ac.uk (score 10)
-- [Research Assistant (Advanced Multimodal AI &amp; Human - Robot Interaction)](https://www.jobs.ac.uk/job/DUA377/research-assistant-advanced-multimodal-ai-and-human-robot-interaction) — Edinburgh Napier University via jobs.ac.uk (score 5)
-- [Research Associate](https://www.imperial.ac.uk/jobs/search-jobs/description/index.php?jobId=30532&jobTitle=Research+Associate) — Imperial College London via university site (score 4)
-- [Research Associate / Senior Research Associate in Catalysis](https://www.bristol.ac.uk/jobs/find/details?jobId=392884&jobTitle=Research%20Associate%20%2F%20Senior%20Research%20Associate%20in%20Catalysis) — University of Bristol via university site (score 2)
-- [Astrophysics Research Software Engineer (Fixed Term)](https://www.cam.ac.uk/jobs/astrophysics-research-software-engineer-fixed-term-lg52081) — University of Cambridge via university site (score 2)
-- [Senior Research Associate (RA2429)](https://vacancies.uea.ac.uk/vacancies/2628/senior-research-associate-ra2429.html) — University of East Anglia via university site (score 2)
-- [Research Assistant in Advanced T cell Therapeutics](https://www.jobs.ac.uk/job/DUA465/research-assistant-in-advanced-t-cell-therapeutics) — University of Oxford via jobs.ac.uk (score 2)
-- [Research Assistant](https://www.jobs.ac.uk/job/DUA429/research-assistant) — University of Oxford via jobs.ac.uk (score 2)
-- [Research Assistant](https://www.jobs.ac.uk/job/DUA268/research-assistant) — University of Oxford via jobs.ac.uk (score 2)
-- [Research Associate in Radio instrumentation for Cosmology (Fixed Term)](https://www.cam.ac.uk/jobs/research-associate-in-radio-instrumentation-for-cosmology-fixed-term-ka52118) — University of Cambridge via university site (score 1)
-- [Research Associate](https://www.jobs.ac.uk/job/DUA423/research-associate) — Cardiff University via jobs.ac.uk (score 1)
-- [Research Associate](https://www.jobs.ac.uk/job/DUA417/research-associate) — Cardiff University via jobs.ac.uk (score 1)
-- [Research Assistant in Community Co-production](https://www.derby.ac.uk/jobs/current-vacancies/research-assistant-community-co-production/) — University of Derby via university site (score 1)
-- [Research Associate (RA2430)](https://vacancies.uea.ac.uk/vacancies/2594/research-associate-ra2430.html) — University of East Anglia via university site (score 1)
-- [Postdoctoral Research Fellow in Biodiversity Economics](https://careers.exeter.ac.uk/vacancies/2553/postdoctoral-research-fellow-in-biodiversity-economics.html) — University of Exeter via university site (score 1)
-- [Postdoctoral Research Associate - INTERNAL ONLY](https://www.kcl.ac.uk/jobs/166005-postdoctoral-research-associate-internal-only) — King's College London via university site (score 1)
-- [Research Associate (Part-Time)](https://www.jobs.ac.uk/job/DUA412/research-associate-part-time) — Cardiff University via jobs.ac.uk (score 0)
-- [Research Assistant or Associate in Materials Innovation](https://www.imperial.ac.uk/jobs/search-jobs/description/index.php?jobId=30553&jobTitle=Research+Assistant+or+Associate+in+Materials+Innovation) — Imperial College London via university site (score 0)
-- [Research Associate](https://www.imperial.ac.uk/jobs/search-jobs/description/index.php?jobId=30547&jobTitle=Research+Associate) — Imperial College London via university site (score 0)
-- [Research Associate](https://www.kcl.ac.uk/jobs/166045-research-associate) — King's College London via university site (score 0)
-- [Marie Sklodowska-Curie Doctoral Researcher in Cartilage Biomechanics (EDI-MSK)](https://jobs.leeds.ac.uk/vacancy.aspx?ref=EPSME1229) — University of Leeds via university site (score 0)
-- [Marie Sklodowska-Curie Doctoral Researcher in in ACL Graft Biomechanics/Tissue Engineering (EDI-MSK)](https://jobs.leeds.ac.uk/vacancy.aspx?ref=EPSME1228) — University of Leeds via university site (score 0)
-- [Marie Sklodowska-Curie Doctoral Researcher in Spinal Ligament Biomechanics (EDI-MSK)](https://jobs.leeds.ac.uk/vacancy.aspx?ref=EPSME1226) — University of Leeds via university site (score 0)
-- [Research Fellow in Central African Carbon Dynamics](https://jobs.leeds.ac.uk/vacancy.aspx?ref=ENVGE1290) — University of Leeds via university site (score 0)
-- [Senior Teaching Fellow in Clinical Pharmacy 0.8fte (Maternity Cover)](https://jobs.ljmu.ac.uk/vacancy/senior-teaching-fellow-in-clinical-pharmacy-08fte-maternity-cover-625010.html) — Liverpool John Moores University via university site (score 0)
-- [Postdoctoral Research Associate in Property Measurement of New Inorganic Materials - Grade 7](https://www.jobs.ac.uk/job/DUA359/postdoctoral-research-associate-in-property-measurement-of-new-inorganic-materials-grade-7) — University of Liverpool via jobs.ac.uk (score 0)
-- [Research Technician](https://www.jobs.manchester.ac.uk/Job/JobDetail?JobId=46494) — University of Manchester via university site (score 0)
-- [Research Associate in Microbial Evolution (Mathematical)](https://www.jobs.manchester.ac.uk/Job/JobDetail?JobId=46747) — University of Manchester via university site (score 0)
-- [Research Technician](https://www.jobs.ac.uk/job/DTZ844/research-technician) — Newcastle University via jobs.ac.uk (score 0)
-- [Research Fellow in Financial Secrecy, Real Estate and Investment Funds](https://www.jobs.ac.uk/job/DTZ081/research-fellow-in-financial-secrecy-real-estate-and-investment-funds) — University of Portsmouth via jobs.ac.uk (score 0)
-- [Computational Senior Research Fellow](https://qmul-jobs.tal.net/vx/mobile-0/appcentre-ext/brand-4/candidate/so/pm/1/pl/3/opp/12282-Computational-Senior-Research-Fellow/en-GB) — Queen Mary University of London via university site (score 0)
-- [RESEARCH ASSISTANT](https://www.swansea.ac.uk/jobs-at-swansea/current-vacancies/details/?opening-id=11519) — Swansea University via university site (score 0)
-- [The Department is looking for a Research Assistant in the area of computational electro-magneto-mechanics for Magnetic Resonance Imaging.](https://emea3.recruitmentplatform.com/apply-app/pages/application-form?jobId=QHUFK026203F3VBQB7VLO8NXD-198255&langCode=en_GB) — Swansea University via university site (score 0)
-- [Post Doctoral Research Fellow or Post Doctoral Research Associate](https://jobs.york.ac.uk/vacancy/post-doctoral-research-fellow-or-post-doctoral-research-associate-624576.html) — University of York via university site (score 0)
+- [Cell Biology and Bioimaging Research Technician - 1430-26](https://hr-jobs.lancaster.ac.uk/Vacancy.aspx?ref=1430-26) — Lancaster University via university site (score 1)
 
 ## Problems
 
@@ -54,6 +18,7 @@
 - University of Dundee: blocked  <https://www.dundee.ac.uk/work-for-us/jobs>
 - Edinburgh Napier University: error TimeoutError: Page.goto: Timeout 45000ms exceeded. <https://jobs.napier.ac.uk/mthrprod_webrecruitment/wrd/run/ETREC107GF.open?WVID=4376296Olf>
 - Glasgow Caledonian University: blocked  <https://www.gcu.ac.uk/jobs>
+- University of Hertfordshire: error TimeoutError: Page.goto: Timeout 45000ms exceeded. <https://www.jobs.herts.ac.uk/>
 - London South Bank University: blocked  <https://www.lsbu.ac.uk/>
 - University of Oxford: blocked  <https://www.ox.ac.uk/about/jobs>
 - Regent's University London: blocked  <https://galileo.wd3.myworkdayjobs.com/regents_university_london_careersite>
@@ -82,17 +47,16 @@
 - Canterbury Christ Church University (52 links; jobs.ac.uk: 0 research) <https://www.canterbury.ac.uk/jobs>
 - University of Chester (102 links; jobs.ac.uk: 0 research) <https://jobs.chester.ac.uk/vacancies.aspx?cat=-1>
 - University of Chichester (27 links; jobs.ac.uk: 0 research) <https://unchili.webitrent.com/unchili_web/wrd/run/ETREC179GF.open?wvid=4211941WJu>
-- City St George's, University of London (186 links; jobs.ac.uk: 2 research) <https://jobs.citystgeorges.ac.uk/>
+- City St George's, University of London (161 links; jobs.ac.uk: 2 research) <https://jobs.citystgeorges.ac.uk/>
 - University for the Creative Arts (127 links; jobs.ac.uk: 0 research) <https://jobs.ucreative.ac.uk/vacancies.aspx?cat=-1>
 - Edge Hill University (111 links; jobs.ac.uk: 0 research) <https://jobs.edgehill.ac.uk/vacancies.aspx?cat=-1>
-- University of Essex (16 links; jobs.ac.uk: 0 research) <https://vacancies.essex.ac.uk/tlive_webrecruitment/wrd/run/ETREC179GF.open?WVID=9918109NEm>
+- University of Essex (47 links; jobs.ac.uk: 0 research) <https://vacancies.essex.ac.uk/tlive_webrecruitment/wrd/run/ETREC179GF.open?WVID=9918109NEm>
 - Falmouth University (130 links; jobs.ac.uk: 0 research) <https://jobs.falmouth.ac.uk/vacancies/vacancy-search-results.aspx?view=list>
 - Goldsmiths, University of London (132 links; jobs.ac.uk: 0 research) <https://jobs.gold.ac.uk/vacancies.aspx?cat=-1>
 - University of Greater Manchester (105 links; jobs.ac.uk: 0 research) <https://jobs.greatermanchester.ac.uk/vacancies.aspx?cat=-1>
 - University of Greenwich (141 links; jobs.ac.uk: 0 research) <https://jobs.gre.ac.uk/vacancies.aspx?cat=-1>
 - Hartpury University (82 links; jobs.ac.uk: 0 research) <https://www.eteach.com/careers/hartpury-ac/>
 - Health Sciences University (54 links; jobs.ac.uk: 0 research) <https://ce0267li.webitrent.com/ce0267li_web/wrd/run/ETREC179GF.open?WVID=68832541iV>
-- University of Hertfordshire (25 links; jobs.ac.uk: 0 research) <https://www.jobs.herts.ac.uk/>
 - University of the Highlands and Islands (65 links; jobs.ac.uk: 0 research) <https://www.uhi.ac.uk/en/staff/vacancies>
 - University of Huddersfield (49 links; jobs.ac.uk: 1 research) <https://www.hud.ac.uk/hr/jobs/>
 - University of Hull (49 links; jobs.ac.uk: 2 research) <https://www.hull.ac.uk/about/jobs/>
@@ -116,7 +80,7 @@
 - Plymouth Marjon University (23 links; jobs.ac.uk: 0 research) <https://ce0774li.webitrent.com/ce0774li_webrecruitment/wrd/run/ETREC179GF.open?WVID=1702262QNl>
 - University of Plymouth (33 links; jobs.ac.uk: 3 research) <https://hrservices.plymouth.ac.uk/tlive_webrecruitment/wrd/run/ETREC179GF.open?WVID=1602750fTZ>
 - Queen Margaret University (165 links; jobs.ac.uk: 0 research) <https://www.qmu.ac.uk/footer/vacancies/vacancies/>
-- Ravensbourne University London (79 links; jobs.ac.uk: 0 research) <https://jobs.ravensbourne.ac.uk/vacancies.aspx?cat=-1>
+- Ravensbourne University London (75 links; jobs.ac.uk: 0 research) <https://jobs.ravensbourne.ac.uk/vacancies.aspx?cat=-1>
 - Richmond American University London (25 links; jobs.ac.uk: 0 research) <https://richmondamericanuniversitylondon.teamtailor.com/>
 - University of Roehampton (27 links; jobs.ac.uk: 0 research) <https://unroeli.webitrent.com/unroeli_webrecruitment/wrd/run/ETREC179GF.open?WVID=636993DL04>
 - Royal Agricultural University (108 links; jobs.ac.uk: 0 research) <https://www.rau.ac.uk/about-us/jobs>
@@ -133,7 +97,7 @@
 - University of Sunderland (56 links; jobs.ac.uk: 0 research) <https://jobs.sunderland.ac.uk/vacancies.aspx?cat=-1>
 - Teesside University (29 links; jobs.ac.uk: 0 research) <https://tuwpapps.tees.ac.uk/trent22live_webrecruitment/wrd/run/ETREC179GF.open?WVID=99338178cL>
 - University of Wales Trinity Saint David (25 links; jobs.ac.uk: 0 research) <https://jobs.uwtsd.ac.uk/Home>
-- University of the West of Scotland (29 links; jobs.ac.uk: 0 research) <https://ce0974li.webitrent.com/ce0974li_webrecruitment/wrd/run/etrec179gf.open?wvid=3866692FHL>
+- University of the West of Scotland (72 links; jobs.ac.uk: 0 research) <https://www.uws.ac.uk/about-uws/working-at-uws>
 - University of West London (122 links; jobs.ac.uk: 0 research) <https://jobs.uwl.ac.uk/vacancies.aspx?cat=-1>
 - University of Westminster (81 links; jobs.ac.uk: 0 research) <https://vacancies.westminster.ac.uk/>
 - University of Winchester (187 links; jobs.ac.uk: 0 research) <https://www.winchester.ac.uk/>
