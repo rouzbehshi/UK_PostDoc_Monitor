@@ -1,10 +1,10 @@
-# Run 2026-12-25
+# Run 2026-12-26
 
 - Universities scanned: 163
-- Pages loaded fine: 145 (64 with research posts, 81 with none listed today)
-- Problems: 18
+- Pages loaded fine: 148 (69 with research posts, 79 with none listed today)
+- Problems: 15
 - jobs.ac.uk employer pages found: 131 of 163
-- Research postings listed today (both sources, de-duplicated): 590
+- Research postings listed today (both sources, de-duplicated): 626
 - **New since last run: 0**
 
 ## New postings
@@ -12,21 +12,18 @@
 
 ## Problems
 
-- University of Aberdeen: error TimeoutError: Page.goto: Timeout 45000ms exceeded. <https://www.abdn.ac.uk/jobs/vacancies/index.php>
+- University of the Arts London: few_links  <https://jobs.arts.ac.uk/>
 - Birmingham Newman University: blocked  <https://newman.ac.uk/jobs/work-at-birmingham-newman/>
 - University of Dundee: blocked  <https://www.dundee.ac.uk/work-for-us/jobs>
 - Edinburgh Napier University: error TimeoutError: Page.goto: Timeout 45000ms exceeded. <https://jobs.napier.ac.uk/mthrprod_webrecruitment/wrd/run/ETREC107GF.open?WVID=4376296Olf>
 - University of Exeter: error TimeoutError: Page.goto: Timeout 45000ms exceeded. <https://www.exeter.ac.uk/about/prospective/joinus/vacancies/>
 - Glasgow Caledonian University: blocked  <https://www.gcu.ac.uk/jobs>
 - London South Bank University: blocked  <https://www.lsbu.ac.uk/>
-- University of Nottingham: error TimeoutError: Page.goto: Timeout 45000ms exceeded. <https://www.nottingham.ac.uk/working-here/index.aspx>
-- Open University: error TimeoutError: Page.goto: Timeout 45000ms exceeded. <https://jobs.open.ac.uk/>
 - University of Oxford: blocked  <https://www.ox.ac.uk/about/jobs>
 - Regent's University London: blocked  <https://galileo.wd3.myworkdayjobs.com/regents_university_london_careersite>
 - University of South Wales: blocked  <https://www.southwales.ac.uk/jobs/>
 - University College Birmingham: error TimeoutError: Page.goto: Timeout 45000ms exceeded. <https://jobs.ucb.ac.uk/>
 - University College London: blocked  <https://www.ucl.ac.uk/work-at-ucl/search-jobs>
-- University of Warwick: error TimeoutError: Page.goto: Timeout 45000ms exceeded. <https://warwick.ac.uk/vacancies>
 - London School of Hygiene & Tropical Medicine: blocked  <https://jobs.lshtm.ac.uk/>
 - Royal Central School of Speech and Drama: blocked  <https://www.cssd.ac.uk/>
 - SRUC (Scotland's Rural College): blocked  <https://www.sruc.ac.uk/>
@@ -36,7 +33,6 @@
 - Abertay University (25 links; jobs.ac.uk: 1 research) <https://ce0173li.webitrent.com/ce0173li_webrecruitment/wrd/run/ETREC179GF.open?WVID=71870904bp>
 - Aberystwyth University (102 links; jobs.ac.uk: 0 research) <https://jobs.aber.ac.uk/en/home.html>
 - Anglia Ruskin University (130 links; jobs.ac.uk: 0 research) <https://jobs.aru.ac.uk/>
-- University of the Arts London (43 links; jobs.ac.uk: 0 research) <https://jobs.arts.ac.uk/>
 - Arts University Bournemouth (477 links; jobs.ac.uk: 0 research) <https://aub.ac.uk/working-at-aub/vacancies>
 - Arts University Plymouth (108 links; jobs.ac.uk: 0 research) <https://www.aup.ac.uk/>
 - Bath Spa University (30 links; jobs.ac.uk: 0 research) <https://bathspa.pinpointhq.com/>
@@ -55,7 +51,7 @@
 - Edge Hill University (113 links; jobs.ac.uk: 0 research) <https://jobs.edgehill.ac.uk/vacancies.aspx?cat=-1>
 - Falmouth University (135 links; jobs.ac.uk: 0 research) <https://jobs.falmouth.ac.uk/vacancies/vacancy-search-results.aspx?view=list>
 - University of Greater Manchester (105 links; jobs.ac.uk: 0 research) <https://jobs.greatermanchester.ac.uk/vacancies.aspx?cat=-1>
-- Hartpury University (78 links; jobs.ac.uk: 0 research) <https://www.eteach.com/careers/hartpury-ac/>
+- Hartpury University (77 links; jobs.ac.uk: 0 research) <https://www.eteach.com/careers/hartpury-ac/>
 - Health Sciences University (54 links; jobs.ac.uk: 0 research) <https://ce0267li.webitrent.com/ce0267li_web/wrd/run/ETREC179GF.open?WVID=68832541iV>
 - University of the Highlands and Islands (65 links; jobs.ac.uk: 0 research) <https://www.uhi.ac.uk/en/staff/vacancies>
 - University of Huddersfield (49 links; jobs.ac.uk: 1 research) <https://www.hud.ac.uk/hr/jobs/>
@@ -70,7 +66,6 @@
 - University of Liverpool (8 links; jobs.ac.uk: 8 research) <https://www.liverpool.ac.uk/working/jobvacancies/currentvacancies>
 - London Metropolitan University (122 links; jobs.ac.uk: 0 research) <https://www.londonmet.ac.uk/about/jobs-at-london-met/>
 - London School of Economics and Political Science (14 links; jobs.ac.uk: 2 research) <https://jobs.lse.ac.uk/V2/Vacancy>
-- Newcastle University (89 links; jobs.ac.uk: 9 research) <https://www.ncl.ac.uk/vacancies/>
 - University of Northampton (58 links; jobs.ac.uk: 0 research) <https://jobs.northampton.ac.uk/home.html>
 - Northeastern University London (194 links; jobs.ac.uk: 3 research) <https://www.nulondon.ac.uk/about-us/job-opportunities/>
 - Norwich University of the Arts (116 links; jobs.ac.uk: 0 research) <https://norwichuni.ac.uk/about-us/work-at-norwich/>
